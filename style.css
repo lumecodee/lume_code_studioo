@@ -1,701 +1,355 @@
+/* =========================
+   VARIABLES
+========================= */
+
+:root {
+    --bg: #080f1c;
+    --card: #101d30;
+    --card-light: #152740;
+
+    --blue: #2589ff;
+    --blue-light: #65b5ff;
+
+    --text: #e5edf7;
+    --text-muted: #9aadc3;
+
+    --border: rgba(101, 181, 255, 0.15);
+}
+
+
+/* =========================
+   RESET
+========================= */
 
 * {
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
+
+/* =========================
+   BODY
+========================= */
 
 body {
-    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
 
-    background:
-        radial-gradient(
-            circle at top,
-            #29449e,
-            #0e204b 45%,
-            #10268a 100%
-        );
-
-    color: #f8fafc;
-
-    font-family:
-        Arial,
-        Helvetica,
-        sans-serif;
-
-    padding: 20px 12px;
-
-    line-height: 1.6;
-}
-
-
-
-body > section,
-.card,
-.webshop,
-.suii,
-#precios {
-    width: 100%;
-    max-width: 700px;
-    margin-left: auto;
-    margin-right: auto;
-}
-
-
-/* =========================================================
-   TITULOS
-========================================================= */
-
-h1 {
-    text-align: center;
-
-    font-size: clamp(
-        2.2rem,
-        10vw,
-        4rem
-    );
-
-    line-height: 1.1;
-
-    margin: 20px 0;
-
-    letter-spacing: 1px;
-
-    background: linear-gradient(
-        90deg,
-        #ffffff,
-        #93c5fd,
-        #c4b5fd
-    );
-
-    -webkit-background-clip: text;
-    background-clip: text;
-
-    color: transparent;
-}
-
-    
-
-h2 {
-    text-align: center;
-
-    font-size: clamp(
-        1rem,
-        4.5vw,
-        1.5rem
-    );
-
-    line-height: 1.5;
-
-    font-weight: 400;
-
-    color: #cbd5e1;
-
-    margin: 15px 0 25px;
-}
-
-
-h3 {
-    text-align: center;
-
-    font-size: clamp(
-        1.2rem,
-        5vw,
-        1.7rem
-    );
-
-    margin-bottom: 15px;
-
-    color: #f8fafc;
-}
-
-
-/* =========================================================
-   TEXTO
-========================================================= */
-
-p {
-    width: 100%;
-
-    color: #cbd5e1;
-
-    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
 
     line-height: 1.8;
-
-    margin: 20px auto;
-
-    text-align: left;
+    padding: 30px 15px;
 }
 
 
-/* =========================================================
-   LINKS
-========================================================= */
+/* =========================
+   CONTENEDOR PRINCIPAL
+========================= */
 
-a {
-    color: inherit;
+.suii {
+    max-width: 900px;
+    margin: 0 auto;
 }
 
 
-/* =========================================================
-   CARD GENERAL
-========================================================= */
+/* =========================
+   TARJETAS
+========================= */
 
-    img.logo {
-        display: block;
+.card {
+    background: var(--card);
 
-        width: 100px;
-        max-width: 100%;
-
-        height: auto;
-
-        margin: 20px auto;
-
-        border-radius: 15px;
-
-        object-fit: cover;
-
-        box-shadow:
-            0 8px 25px
-            rgba(0, 0, 0, 0.35);}
-    
-        a{
-            color: green;
-        }
-        .card {
-    width: 100%;
-
-    padding: 20px;
-
-    margin: 15px auto;
-
-    border-radius: 20px;
-
-    background:
-        rgba(255, 255, 255, 0.055);
-
-    border:
-        1px solid
-        rgba(255, 255, 255, 0.12);
-
-    backdrop-filter: blur(12px);
-
-    box-shadow:
-        0 10px 35px
-        rgba(0, 0, 0, 0.25);
-}
-
-
-/* =========================================================
-   BOTONES / NAVEGACION
-========================================================= */
-
-.card > a {
-    display: block;
-
-    width: 100%;
-
-    text-decoration: none;
-
-    margin: 12px 0;
-}
-.cardd  {
-    display: block;
-
-    width: 100%;
-
-    text-decoration: none;
-
-    margin: 12px 0;
-    background-color: cadetblue;
-}
-
-
-.Pss {
-    display: block;
-
-    width: 100%;
-
-    padding: 16px 18px;
-
-    border-radius: 15px;
-
-    text-align: center;
-
-    font-size: 1rem;
-
-    font-weight: bold;
-
-    color: white;
-
-    background:
-        rgba(255, 255, 255, 0.07);
-
-    border:
-        1px solid
-        rgba(255, 255, 255, 0.15);
-
-    transition:
-        transform 0.2s ease,
-        background 0.2s ease,
-        box-shadow 0.2s ease;
-}
-
-
-.Pss:active {
-    transform: scale(0.96);
-
-    background:
-        rgba(147, 197, 253, 0.15);
-}
-
-
-/* =========================================================
-   BOTONES DE VENTA
-========================================================= */
-
-.btn {
-    display: block;
-
-    width: 100%;
-
-    padding: 16px 20px;
-
-    margin: 20px auto 5px;
-
+    border: 1px solid var(--border);
     border-radius: 14px;
 
-    border: none;
+    padding: 30px;
+    margin-bottom: 25px;
 
-    text-align: center;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
 
-    text-decoration: none;
+    transition: border-color 0.3s ease;
+}
 
-    font-weight: bold;
-
-    font-size: 1rem;
-
-    color: white;
-
-    background:
-        rgba(59, 130, 246, 0.75);
-
-    box-shadow:
-        0 8px 20px
-        rgba(0, 0, 0, 0.25);
-
-    transition:
-        transform 0.2s ease,
-        background 0.2s ease;
+.card:hover {
+    border-color: var(--blue);
 }
 
 
-.btn:active {
-    transform: scale(0.96);
+/* =========================
+   TITULOS
+========================= */
+
+h1 {
+    color: var(--blue-light);
+
+    font-size: 27px;
+    line-height: 1.4;
+
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+h2 {
+    color: var(--blue-light);
+
+    font-size: 22px;
+    margin-bottom: 20px;
 }
 
 
-/* =========================================================
+/* =========================
+   TEXTOS
+========================= */
+
+p {
+    color: var(--text-muted);
+
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+strong {
+    color: var(--blue-light);
+}
+
+span {
+    color: var(--blue-light);
+}
+
+
+/* =========================
    LISTAS
-========================================================= */
+========================= */
 
 ul,
 ol {
-    width: 100%;
-
-    padding-left: 25px;
-
-    color: #cbd5e1;
-
-    line-height: 1.8;
+    padding-left: 20px;
 }
-
 
 li {
-    margin-bottom: 8px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
 }
 
 
-/* =========================================================
+/* =========================
+   IMAGEN
+========================= */
+
+img {
+    display: block;
+
+    max-width: 100%;
+    height: auto;
+
+    border-radius: 12px;
+    margin: 20px 0;
+
+    border: 1px solid var(--border);
+}
+
+
+/* =========================
+   SUJETOS
+========================= */
+
+.sujeto {
+    background: var(--card-light);
+
+    padding: 18px;
+    border-left: 3px solid var(--blue);
+
+    border-radius: 5px;
+
+    color: var(--text);
+}
+
+
+/* =========================
    SEPARADORES
-========================================================= */
+========================= */
 
 hr {
-    width: 85%;
-
-    margin: 30px auto;
-
     border: none;
 
-    border-top:
-        1px solid
-        rgba(255, 255, 255, 0.15);
+    height: 1px;
+    background: var(--border);
+
+    margin-bottom: 20px;
 }
 
 
-/* =========================================================
-   PÁGINA A.B.C.A
-========================================================= */
+/* =========================
+   ENLACES
+========================= */
 
-body:has(h1) p {
-    overflow-wrap: break-word;
+a {
+    text-decoration: none;
+    color: var(--blue-light);
+
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: white;
 }
 
 
-/* =========================================================
-   S.U.I.I
-========================================================= */
+/* BOTÓN INICIO */
 
-.suii {
-    width: 100%;
+.Pss {
+    display: inline-block;
 
-    max-width: 700px;
+    background: var(--card-light);
 
-    margin: auto;
+    border: 1px solid var(--border);
+    border-radius: 8px;
 
-    text-align: center;
+    padding: 10px 25px;
+
+    color: var(--blue-light);
+
+    transition: 0.3s ease;
+}
+
+.Pss:hover {
+    background: var(--blue);
+    color: white;
+
+    transform: translateY(-2px);
 }
 
 
-.suii h1 {
-    font-size: clamp(
-        1.8rem,
-        8vw,
-        3rem
-    );
-}
 
 
-.suii h2 {
-    color: #cbd5e1;
-}
-
-
-.suii p {
-    padding: 5px;
-
-    margin: 18px auto;
-}
-
-
-/* Imagen SUII */
-
-.suii img {
-    display: block;
-
-    width: 110px;
-    max-width: 100%;
-
-    height: auto;
-
-    margin: 25px auto;
-
-    border-radius: 15px;
-
-    object-fit: cover;
-
-    box-shadow:
-        0 8px 25px
-        rgba(0, 0, 0, 0.35);
-}
-
-
-/* =========================================================
-   WEBSHOP
-========================================================= */
-
-.webshop {
-    text-align: center;
-
-    padding: 10px 0 25px;
-}
-
-
-.webshop h3:first-child {
-    font-size: clamp(
-        2rem,
-        9vw,
-        3.5rem
-    );
-
-    background: linear-gradient(
-        90deg,
-        #ffffff,
-        #93c5fd
-    );
-
-    -webkit-background-clip: text;
-    background-clip: text;
-
-    color: transparent;
-}
-
-
-.webshop h3:last-child {
-    font-size: 1rem;
-
-    font-weight: normal;
-
-    color: #cbd5e1;
-}
-
-
-/* =========================================================
-   TIENDA / PRECIOS
-========================================================= */
-
-#precios {
-    width: 100%;
-
-    max-width: 700px;
-
-    margin: 30px auto;
-}
-
-
-.title {
-    text-align: center;
-
-    margin-bottom: 25px;
-}
-
-
-.cards {
-    display: flex;
-
-    flex-direction: column;
-
-    gap: 20px;
-
-    width: 100%;
-}
-
-
-/* =========================================================
-   PRECIO
-========================================================= */
-
-.price {
-    text-align: center;
-
-    font-size: 2rem;
-
-    font-weight: bold;
-
-    margin: 15px 0;
-
-    color: #93c5fd;
-}
-
-
-/* =========================================================
-   TARJETAS DE PLANES
-========================================================= */
-
-.cards .card {
-    width: 100%;
-
-    margin: 0;
-}
-
-
-.cards .card ul {
-    margin-top: 15px;
-}
-
-
-/* =========================================================
-   CONTACTO
-========================================================= */
-
-.texto {
-    text-align: center;
-
-    color: #cbd5e1;
-}
-
-
-.texto img {
-    width: 18px;
-
-    height: 18px;
-
-    object-fit: contain;
-
-    vertical-align: middle;
-
-    margin-right: 5px;
-}
-
-
-/* =========================================================
-   GITHUB / ICONOS
-========================================================= */
-
-.card img {
-    max-width: 100%;
-
-    height: auto;
-}
-
-
-.card a img {
-    display: block;
-
-    margin: 10px auto;
-
-    border-radius: 10px;
-
-    transition:
-        transform 0.2s ease;
-}
-
-
-.card a img:active {
-    transform: scale(0.9);
-}
-
-
-/* =========================================================
-   FOOTER
-========================================================= */
-
-footer {
-    width: 100%;
-
-    max-width: 700px;
-
-    margin: 40px auto 10px;
-
-    padding: 20px 10px;
-
-    text-align: center;
-
-    color: #64748b;
-
-    font-size: 0.9rem;
-
-    border-top:
-        1px solid
-        rgba(255, 255, 255, 0.1);
-}
-
-
-/* =========================================================
-   TABLETS
-========================================================= */
-
-@media (min-width: 600px) {
+@media (max-width: 600px) {
 
     body {
-        padding: 40px 25px;
-    }
-
-    p {
-        font-size: 1.05rem;
+        padding: 15px 10px;
     }
 
     .card {
-        padding: 25px;
-    }
-
-    .Pss,
-    .btn {
-        padding: 18px 20px;
-    }
-
-}
-
-
-/* =========================================================
-   PC
-========================================================= */
-
-@media (min-width: 900px) {
-
-    body {
-        padding: 50px 30px;
-    }
-
-    .cards {
-        display: grid;
-
-        grid-template-columns:
-            repeat(3, 1fr);
-
-        align-items: stretch;
-    }
-
-    .cards .card {
-        display: flex;
-
-        flex-direction: column;
-    }
-
-    .cards .btn {
-        margin-top: auto;
-    }
-
-
-    .Pss:hover {
-        transform: translateY(-3px);
-
-        background:
-            rgba(255, 255, 255, 0.12);
-
-        box-shadow:
-            0 0 25px
-            rgba(147, 197, 253, 0.2);
-    }
-
-
-    .btn:hover {
-        transform: translateY(-3px);
-
-        background:
-            rgba(59, 130, 246, 0.95);
-    }
-
-}
-
-
-/* =========================================================
-   CELULARES PEQUEÑOS
-========================================================= */
-
-@media (max-width: 380px) {
-
-    body {
-        padding: 12px 9px;
-    }
-
-    .card {
-        padding: 16px;
-        border-radius: 17px;
+        padding: 20px;
     }
 
     h1 {
-        font-size: 2.1rem;
+        font-size: 21px;
     }
 
     h2 {
-        font-size: 0.95rem;
+        font-size: 19px;
     }
 
     p {
-        font-size: 0.94rem;
+        font-size: 14px;
+    }
 
+}
+
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 20px 12px;
+    }
+
+    .suii {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .card {
+        padding: 22px;
+        margin-bottom: 18px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    p {
+        font-size: 15px;
         line-height: 1.7;
     }
 
-    .Pss,
-    .btn {
-        padding: 15px;
+}
+
+
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 12px 8px;
+    }
+
+    .card {
+        padding: 17px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 20px;
+        line-height: 1.4;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.7;
+        overflow-wrap: break-word;
+    }
+
+    span {
+        font-size: 14px;
+    }
+
+    img {
+        width: 90px;
+        height: auto;
+    }
+
+    ul,
+    ol {
+        padding-left: 18px;
+    }
+
+    li {
+        font-size: 14px;
+    }
+
+    .sujeto {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    .Pss {
+        display: block;
+        text-align: center;
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    h1 {
+        font-size: 18px;
+    }
+
+    .card {
+        padding: 14px;
+    }
+
+    p {
+        font-size: 13px;
     }
 
 }
