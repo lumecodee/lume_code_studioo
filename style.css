@@ -101,7 +101,7 @@ h1 {
     -webkit-background-clip: text;
     background-clip: text;
 
-    color: transparent;
+    color: transparent with a fallback color of var(--text);
 
 }
 
